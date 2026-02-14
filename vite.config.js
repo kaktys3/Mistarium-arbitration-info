@@ -10,4 +10,10 @@ export default defineConfig({
       },
     }),
   ],
+
+  // 👇 ВАЖЛИВО ДЛЯ GITHUB PAGES
+  base: '/Mistarium/',
+  build: {
+    outDir: 'docs',       // замість dist
+  },
 })
